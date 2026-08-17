@@ -44,9 +44,3 @@ If you encounter bugs, have suggestions, or need further assistance:
 
 * **Discord:** `@menzofr`
 * **GitHub:** Open an issue in the [Issues](../../issues) tab
-
----
-
-## 🤝 Support & Feedback
-
-If you encounter bugs, have suggestions, or need help with installation, please open an issue in the **[Issues](../../issues)** tab.
